@@ -1,5 +1,5 @@
-This page
+This page aims to cover some of the common questions/criticisms of the HR-DIC technique.
 
-- out-of-plane movement
-- surface vs bulk 
-- error of measurement 
+- Out-of-plane movement
+- Are the strains measured on the surface representative of the bulk
+- Error of measurement 
