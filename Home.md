@@ -1,3 +1,30 @@
-Welcome to the HRDIC wiki!
+## Pages on wiki:
 
-We can use this to share information about data analysis but also experimental procedures, notes on microscopes, tips, tricks etc.
+### Gold remodelling
+- styrene
+- water vapour
+
+###Technique validation
+- out-of-plane movement
+- surface vs bulk 
+- error of measurement 
+
+### Microscopes
+- quanta
+- Magaellan
+
+
+### testing
+- in-situ
+- deben
+- K&W
+-
+
+### Software
+
+### Data sets
+
+### Publications
+
+
+
