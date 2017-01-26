@@ -11,12 +11,12 @@
 - quanta
 - Magaellan
 
-
 ### testing
 - in-situ
 - deben
 - K&W
--
+
+### Ideas
 
 ### Software
 
