@@ -2,9 +2,7 @@
 
 ### [[Technique validation|Technique validation]]
 
-### Microscopes
-- quanta
-- Magaellan
+### [[Microscopes|Microscopes]]
 
 ### testing
 - in-situ
