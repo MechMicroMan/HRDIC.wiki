@@ -1,8 +1,6 @@
 ## Pages on wiki:
 
-### Gold remodelling
-- styrene
-- water vapour
+###[[Gold remodelling|Gold remodelling]]
 
 ###Technique validation
 - out-of-plane movement
