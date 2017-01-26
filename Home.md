@@ -1,11 +1,8 @@
-## Pages on wiki:
+## Pages 
 
-###[[Gold remodelling|Gold remodelling]]
+### [[Gold remodelling|Gold remodelling]]
 
-###Technique validation
-- out-of-plane movement
-- surface vs bulk 
-- error of measurement 
+### [[Technique validation|Technique validation]]
 
 ### Microscopes
 - quanta
