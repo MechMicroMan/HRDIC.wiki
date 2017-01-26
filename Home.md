@@ -1,5 +1,3 @@
-## Pages 
-
 ### [[Gold remodelling|Gold remodelling]]
 
 ### [[Technique validation|Technique validation]]
