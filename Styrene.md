@@ -8,6 +8,9 @@ The alternative remodelling methodology was developed using styrene as an altern
 2. 2-4 days remodelling at 175C
 3. Speckle size produce can be used at Horizontal Field Widths of 10-20um at a resolution of 2048 x 1768 pixels.
 
-**Current Remodelling Parameters that have proved successful on Magnesium alloys** .....
+**Current Remodelling Parameters that have proved successful on Magnesium alloys**
+1. 2 minutes sputter coating at 40mA using Edwards sputter coater
+2. 2 weeks remodelling at 150C
+3. Speckle size produce can be used at Horizontal Field Widths of 15um at a resolution of 2048 x 1768 pixels.
 
 
