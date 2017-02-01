@@ -1,1 +1,1 @@
-![](https://dl.dropboxusercontent.com/u/5636006/Slip%20band%20characterisation%20in%20Ti-6Al-4V%20with%20varying%20degrees%20of%20macrozone_ti2015%20proceedings.pdf)
+[Macrozone.pdf](https://dl.dropboxusercontent.com/u/5636006/Macrozone.pdf)
