@@ -1,7 +1,7 @@
-** In-situ**
+** In-situ **
 - Deben
 
-** Ex-situ**
+** Ex-situ **
 - Kammrath & Weiss
 - Bose Rig (HCF)
 - Instron 5569
