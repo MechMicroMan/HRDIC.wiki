@@ -10,5 +10,5 @@
 ### [[Publications|Publications]]
 ### [[People|People]]
 
-### [[Wiki requests|Requests for sections on the wiki]]
+### [[Wiki requests|Requests for sections on wiki]]
 
