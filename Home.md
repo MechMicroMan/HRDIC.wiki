@@ -1,5 +1,7 @@
 # Welcome to the HR DIC group wiki
 
+![Pretty picture by Allan](https://dl.dropboxusercontent.com/u/1296308/Allan_Ni.png)
+
 ## Sample preparation and gold remodelling
 ### [[Gold remodelling|Gold remodelling]]
 ### [[Materials|Materials]]
