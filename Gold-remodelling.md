@@ -6,7 +6,7 @@ This section is for discussing the gold remodelling technique. Currently, we use
 - 3 minutes sputter coating at 40mA using Edwards sputter coater
 - 2-4 days remodelling at 175C
 - Speckle size produce can be used at Horizontal Field Widths of 10-20um at a resolution of 2048 x 1768 pixels
-- Unable to do EBSD through gold pattern
+- Unable to do EBSD through gold pattern (at 20kV on the CamScan)
 
 **Current Remodelling Parameters that have proved successful on Magnesium alloys**
 - 2 minutes sputter coating at 40mA using Edwards sputter coater
