@@ -1,4 +1,4 @@
-#Gold remodelling on a Ni-based superalloy RR1000
+###Gold remodelling on a Ni-based superalloy RR1000
 - Figure 1 demonstrates a matrix of sputter time (assumed 1 min = 10nm) and remodel time at temperature ~200&deg;C
 ![Masters thesis, Carsten Drouven 2016](https://www.dropbox.com/s/72hx8szcagdood7/Fig16.png?dl=1)
 Figure 1
