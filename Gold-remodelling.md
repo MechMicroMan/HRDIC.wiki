@@ -19,4 +19,4 @@ This section is for discussing the gold remodelling technique. Currently, we use
 - 5 minutes sputter coating at 40mA using Edwards sputter coater
 - 3-4 hours remodelling at 305C
 - Speckle size produce can be used at Horizontal Field Widths of 37.6um at a resolution of 2048 x 1768 pixels
-- Unable to do EBSD through gold pattern
+- Able to do EBSD through gold pattern at 30 kV on Q650, but requires long dwell times so compromise on spatial resolution
