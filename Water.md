@@ -2,6 +2,8 @@
 
 ![](https://www.dropbox.com/s/72hx8szcagdood7/Fig16.png?dl=0)
 
+![](https://www.dropbox.com/home/public?preview=Fig16.png&share=1)
+
 - https://www.dropbox.com/s/72hx8szcagdood7/Fig16_speckleSputterRemodelMatrix.png?dl=0
 
 - https://dl.dropboxusercontent.com/u/1296308/Allan_Ni.png
