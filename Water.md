@@ -4,4 +4,7 @@
 
 ![](https://drive.google.com/file/d/0B7wxdZUdwG-8NTJucUN1cUhpRXM)
 
-[test](https://www.dropbox.com/s/72hx8szcagdood7/Fig16.png?dl=0)
+[dropboxLink](https://www.dropbox.com/s/72hx8szcagdood7/Fig16.png?dl=0)
+
+[googleDriveLink](https://drive.google.com/file/d/0B7wxdZUdwG-8NTJucUN1cUhpRXM)
+
