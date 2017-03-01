@@ -8,3 +8,4 @@
 
 - https://dl.dropboxusercontent.com/u/1296308/Allan_Ni.png
 
+![](https://www.dropbox.com/home/public?preview=Fig16.png&share=1)
