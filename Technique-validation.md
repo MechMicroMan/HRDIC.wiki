@@ -4,4 +4,4 @@ This page aims to cover some of the common questions/criticisms of the HR-DIC te
 - Are the strains measured on the surface representative of the bulk?
 - Error of measurement 
 
-###[[Errors|Error assessment]]
+###[[Error assessment|Error assessment]]
