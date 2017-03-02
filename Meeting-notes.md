@@ -3,7 +3,7 @@ Informal discussion on current issues and upcoming events.
 
 ###General Actions:
 - Work towards combining Zenodo - digital identifier (doi) - with Jupiter notebook and GitHub when publishing 
-- Keep up-to-date with publications from the [Santa Barbara group](https://scholar.google.com/citations?user=3whYx4UAAAAJ&hl=en)p, who use the speckle technique of gold deposition from solution
+- Keep up-to-date with publications from the [Santa Barbara group](https://scholar.google.com/citations?user=3whYx4UAAAAJ&hl=en), who use the speckle technique of gold deposition from solution
 
 
 ###Specific Actions:
