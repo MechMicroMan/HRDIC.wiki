@@ -7,7 +7,7 @@ Informal discussion on current issues and upcoming events.
 
 
 ###Specific Actions:
-- Joao:
+- João:
     - Need to create a way of saving all data and making it accessible; investigate university cloud storage for data
     - Write code to do the hexagonal-to-orthonormal conversion
     - Prepare talk on mechanics and kinematics to give at a future HRDIC meeting 
