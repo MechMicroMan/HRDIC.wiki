@@ -2,6 +2,8 @@
 
 ![Pretty picture by Allan](https://dl.dropboxusercontent.com/u/1296308/Allan_Ni.png)
 
+## [[Meeting notes|Meeting notes]]
+
 ## Sample preparation and gold remodelling
 ### [[Gold remodelling|Gold remodelling]]
 ### [[Materials|Materials]]
