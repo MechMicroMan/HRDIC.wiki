@@ -17,7 +17,7 @@ Informal discussion on current issues and upcoming events.
     - Create Slack group for HRDIC members
     - Apply to EMAG conference (Manchester) relating HRDCI, EBSD and ECCI
 - Alberto:
-    - Upload slides on difference the between different EBSD systems and their definition of external coordinates
+    - Upload slides on the way in which different EBSD systems define external coordinates
 - David:
     - Look into presenting at British society for strain measurement conference (Sheffield)
 
