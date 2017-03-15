@@ -4,7 +4,7 @@ Error in any DIC measurement can be measured by taking two images of the same ar
 - Ni-based superalloy RR1000, 0.5m mm thick
 - Polished P800, P1200, 6 um diamond, 3 um diamond, 1 um diamond, 15 min conc. OPS
 - Au sputter for 6 minutes, remodel in water vapour at 300 C for 3 hr
-The size of the particles is investigated at 35 kx magnification. Figure 1 and 2 show the Au particle image analysis in Fiji and a histogram of the speckle size distribution, respectively. The modal size of the speckles is ~90 nm.
+- The size of the particles is investigated at 35 kx magnification. Figure 1 and 2 show the Au particle image analysis in Fiji and a histogram of the speckle size distribution, respectively. The modal size of the speckles is ~90 nm.
 
 ![](https://www.dropbox.com/s/q1m1142h3nishuh/speckleFijiAnalysis.png?dl=1)
 ###### Figure 1 Au speckles on RR1000 surfacer, imaged at 35 kx magnification to determine size and spacing. a) shows the BSE image, b) the thresholding and c) the particle outlines
@@ -15,7 +15,7 @@ The size of the particles is investigated at 35 kx magnification. Figure 1 and 2
 #### Microscope conditions for error analysis:
 - Magellan
 - 5 keV (including a 2 keV deceleration), 0.8 nA, WD 3.9 mm
-- 10 us dewll time, no integration/averaging, 8 kx (full screen) magnification
+- BSE CBS detector, 10 us dewll time, no integration/averaging, 8 kx (full screen) magnification
 
 #### Methods and analysis
 - Image is obtained at the focus condition. The stage is then moved in either the positive or negatiove Z stage direction to defocus the image and simulate out-of-plane strain conditions
