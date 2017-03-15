@@ -41,3 +41,6 @@ The size of the particles is investigated at 35 kx magnification. Figure 1 and 2
 
 ![](https://www.dropbox.com/s/8qvaz13ct540088/inPlaneDefoc.png?dl=1)
 ###### Figure 7
+
+
+We can therefore state with confidence that, under these imaging conditions, grains that move out-of-plane by less than 20 um will not give rise to pseudo strains of an appreciable level in regards to the high local strains of 0.2-0.6 that we observe within slip bands
