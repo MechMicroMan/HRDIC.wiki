@@ -16,3 +16,28 @@ The size of the particles is investigated at 35 kx magnification. Figure 1 and 2
 - Magellan
 - 5 keV (including a 2 keV deceleration), 0.8 nA, WD 3.9 mm
 - 10 us dewll time, no integration/averaging, 8 kx (full screen) magnification
+
+#### Methods and analysis
+- Image is obtained at the focus condition. The stage is then moved in either the positive or negatiove Z stage direction to defocus the image and simulate out-of-plane strain conditions
+    - NB: In FEI microscopes the WD link causes automatic re-focussing when moving stage Z. Therefore unlink Z to prevent automatic re-focus. BE CAREUL! Operating the microscope when Z is not linked makes crashing into the polepiece much easier!
+- Figure 3: Strain maps are calculated as a function of strain
+- Figure 4: Average Max shear strain is calculated for each map and plotted as a function of defocus
+- Figure 5: Frequency distribution of Max shear strain values is plotted for all defocus positions
+- Figure 6: Modal value of Max shear strain is plotted as a function of defocus along with the mean max shear strain as shown in Figure 4
+- Figure 7: The components of the in-plane strain tensor are plotted as a function of defocus
+
+
+![](https://www.dropbox.com/s/1bam23rlh26qnf9/focalSeries.png?dl=1)
+Figure 3
+
+![](https://www.dropbox.com/s/x19p0f3k20vbhf4/maxSSDefoc_Mean.png?dl=1)
+Figure 4
+
+![](https://www.dropbox.com/s/3g4mgp2eem2zg2y/histMaxSS.png?dl=1)
+Figure 5
+
+![](https://www.dropbox.com/s/w8ea5ea17mg9j8z/maxSSDefoc_MeanMode.png?dl=1)
+Figure 6
+
+![](https://www.dropbox.com/s/8qvaz13ct540088/inPlaneDefoc.png?dl=1)
+Figure 7
