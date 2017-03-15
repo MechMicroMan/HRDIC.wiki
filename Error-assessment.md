@@ -9,7 +9,7 @@ The size of the particles is investigated at 35 kx magnification. Figure 1 and 2
 ![](https://www.dropbox.com/s/q1m1142h3nishuh/speckleFijiAnalysis.png?dl=1)
 ###### Figure 1 Au speckles on RR1000 surfacer, imaged at 35 kx magnification to determine size and spacing
 
-![](https://www.dropbox.com/s/q2h4btdgc2mb2z8/particleDiameterFreq_35kxMag.tif?dl=1)
+![](https://www.dropbox.com/s/uh2fzifpk6glu4n/particleDiameterFreq_35kxMag.png?dl=1)
 ###### Figure 2 Au speckle size histogram
 
 ##### Microscope conditions for error analysis:
