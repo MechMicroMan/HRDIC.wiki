@@ -42,5 +42,6 @@ Error in any DIC measurement can be measured by taking two images of the same ar
 ![](https://www.dropbox.com/s/8qvaz13ct540088/inPlaneDefoc.png?dl=1)
 ###### Figure 7
 
+#### Conclusions
+We can therefore state with confidence that, under these imaging conditions, grains that move out-of-plane by less than 20 um will not give rise to pseudo strains of an appreciable level in regards to the high local strains of 0.2-0.6 that we observe within slip bands. In RR1000 the mean grain diameter is 40 um, and so a grain would have to deform by 50% strain out-of-plane to give pseudo strains for the in-plane HRDIC calculation. This is unlikely at current deformation levels of 1-3% global plastic strain.
 
-We can therefore state with confidence that, under these imaging conditions, grains that move out-of-plane by less than 20 um will not give rise to pseudo strains of an appreciable level in regards to the high local strains of 0.2-0.6 that we observe within slip bands
