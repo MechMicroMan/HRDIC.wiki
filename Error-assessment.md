@@ -1,6 +1,11 @@
-Error in any DIC measurement can be measured by taking two images of the same area, calculating the displacement field, the strain map and averaging the error
+Error in any DIC measurement can be measured by taking two images of the same area, calculating the displacement field and analysing the strain associated with this strain increment of zero. The following is an example of such a method.
 
-- Figure 1 demonstrates the error in various components of the in-plane strain tensor and the effective strain ("Max Shear") for a back-scattered electron image of gold speckles on Nickel-based superalloy RR1000. Note the horizontal lines in the Eyy (strain in vertical direction) map that arise from the electron beam raster scan in the horizontal direction; this is not noticeable when strain is resolved onto the Exx (horizontal) direction
+#### Material
+- Ni-based superalloy RR1000, 0.5m mm thick
+- Polished P800, P1200, 6 $\mu$m diamond, 3 $\mu$m diamond, 1 $\mu$m diamond, 15 min conc. OPS
+- Au sputter for 6 minutes, remodel in water vapour at 300 $^o$C for 3 hr
 
-![](https://www.dropbox.com/s/1v6uxz0z20lbutk/Fig17_ErrorsHRDIC.png?dl=1)
-##### Figure 1
+#### Microscope conditions:
+- Magellan
+- 5 keV (including a 2 keV deceleration), 0.8 nA, WD 3.9 mm
+- 10 us dewll time, no integration/averaging, 8 kx (full screen) magnification
