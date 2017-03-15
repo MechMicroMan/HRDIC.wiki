@@ -18,12 +18,12 @@ Error in any DIC measurement can be measured by taking two images of the same ar
 - BSE CBS detector, 10 us dewll time, no integration/averaging, 8 kx (full screen) magnification
 
 #### Methods and analysis
-- Image is obtained at the focus condition. The stage is then moved in either the positive or negatiove Z stage direction to defocus the image and simulate out-of-plane strain conditions
+- Image is obtained at the focus condition. The stage is then moved in either the positive or negative Z stage direction to defocus the image and simulate out-of-plane strain conditions - **will this create a pseudo strain in our in-plane strain hrdic measurement?**
     - NB: In FEI microscopes the WD link causes automatic re-focussing when moving stage Z. Therefore unlink Z to prevent automatic re-focus. BE CAREUL! Operating the microscope when Z is not linked makes crashing into the polepiece much easier!
-- Figure 3: Strain maps are calculated as a function of strain
+- Figure 3: Strain maps are calculated as a function of defocus
 - Figure 4: Average Max shear strain is calculated for each map and plotted as a function of defocus
 - Figure 5: Frequency distribution of Max shear strain values is plotted for all defocus positions
-- Figure 6: Modal value of Max shear strain is plotted as a function of defocus along with the mean max shear strain as shown in Figure 4
+- Figure 6: Modal (most common) value of Max shear strain is plotted as a function of defocus along with the mean max shear strain as shown in Figure 4
 - Figure 7: The components of the in-plane strain tensor are plotted as a function of defocus
 
 
@@ -43,7 +43,7 @@ Error in any DIC measurement can be measured by taking two images of the same ar
 ###### Figure 7
 
 #### Conclusions
-We can therefore state with confidence that, under these imaging conditions, grains that move out-of-plane by less than 20 um will not give rise to pseudo strains of an appreciable level in regards to the high local strains of 0.2-0.6 that we observe within slip bands. In RR1000 the mean grain diameter is 40 um, and so a grain would have to deform by 50% strain out-of-plane to give pseudo strains for the in-plane HRDIC calculation. This is unlikely at current deformation levels of 1-3 % global plastic strain, but such a statement requires validation by atomic-force microscopy, or similar, to determine topographical changes as a function of strain for this alloy.
+We can therefore state with confidence that, under these imaging conditions, grains that move out-of-plane by less than ~20 um will not give rise to pseudo strains of an appreciable level (strain 0.03-0.05) in regards to the high local strains of 0.2-0.6 that we observe within slip bands. In RR1000 the mean grain diameter is 40 um, and so a grain would need to deform by 50 % plastic strain out-of-plane to give pseudo strains for the in-plane HRDIC calculation. This is unlikely at current deformation levels of 1-3 % global plastic strain, but such a statement requires validation by atomic-force microscopy, or similar, to determine topographical changes as a function of strain for this alloy.
 
 
 ### Raw data
