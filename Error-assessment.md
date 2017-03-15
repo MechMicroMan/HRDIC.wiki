@@ -28,16 +28,16 @@ The size of the particles is investigated at 35 kx magnification. Figure 1 and 2
 
 
 ![](https://www.dropbox.com/s/1bam23rlh26qnf9/focalSeries.png?dl=1)
-Figure 3
+###### Figure 3
 
 ![](https://www.dropbox.com/s/x19p0f3k20vbhf4/maxSSDefoc_Mean.png?dl=1)
-Figure 4
+###### Figure 4
 
 ![](https://www.dropbox.com/s/3g4mgp2eem2zg2y/histMaxSS.png?dl=1)
-Figure 5
+###### Figure 5
 
 ![](https://www.dropbox.com/s/w8ea5ea17mg9j8z/maxSSDefoc_MeanMode.png?dl=1)
-Figure 6
+###### Figure 6
 
 ![](https://www.dropbox.com/s/8qvaz13ct540088/inPlaneDefoc.png?dl=1)
-Figure 7
+###### Figure 7
