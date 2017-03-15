@@ -1,4 +1,4 @@
-Error in any DIC measurement can be measured by taking two images of the same area, calculating the displacement field and analysing the strain associated with this strain increment of zero. The following is an example of such a method.
+Error in any DIC measurement can be measured by taking two images of the same area, calculating the displacement field and analysing the strain associated with this strain increment of zero. The following is an example of such a method. A link to the raw data is given at the end.
 
 #### Material
 - Ni-based superalloy RR1000, 0.5m mm thick
