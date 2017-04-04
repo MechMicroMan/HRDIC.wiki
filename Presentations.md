@@ -1,4 +1,4 @@
-Links to presentations to be used when looking for pretty pictures/inspiration. Please remember it is polite to ask people if you can use their pictures before using them.
+Links to presentations to be used when looking for pretty pictures/inspiration. Please remember it is polite to ask the authors if you can use their images before using them.
 
 ## 2017
 - [Plasticity 2017 JQF](https://www.dropbox.com/s/hfxzurmvar6w2s5/Al_particles.pptx?dl=1)
