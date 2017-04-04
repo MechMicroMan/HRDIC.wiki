@@ -1,5 +1,8 @@
 ## Please put your name, status, together with a short description of what you'd like to gain from HR-DIC.
 
+### Ed Pickering (Lecturer)
+Interested in using HRDIC to characterise the ductile-to-brittle transition in BCC alloys (and examine effect of irradiation damage to boot!)
+
 ### Rhys Thomas (3rd year PhD)
 
 Investigating strain behaviour in irradiated and/or hydrided ZIRLO and Zircaloy-4 using styrene vapour assisted gold remodelling on the FEI Magellan.
@@ -11,6 +14,6 @@ Characterisation of strain behaviour in:
  - CP-Ti at different temperatures (current max.=300 C) using water vapour assisted gold remodelling on the FEI Magellan.
  - Currently trying to tests RR1000 nickel superalloy at high temperatures (max.=750 C) using water vapour assisted gold remodelling on the FEI Magellan.
 
-### João Quinta da Fonseca 
+### João Quinta da Fonseca (The Boss)
 
 Interested in using HRDIC to study polycrystalline plasticity in any material (not fussy).
