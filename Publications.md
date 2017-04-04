@@ -5,8 +5,8 @@
 [D. Lunt, J.Q. da Fonseca, D. Rugg, M. Preuss, **Slip Band Characterisation in Ti-6Al-4V with Varying Degrees of Macrozones**, in: V. Venkatesh, A.L. Pilchak, J.E. Allison, S. Ankem, R. Boyer, J. Christodoulou, H.L. Fraser, M.A. Imam, Y. Kosaka, H.J. Rack, A. Chatterjee, A. Woodfield (Eds.), Proceedings of the 13th World Conference on Titanium, John Wiley & Sons, Inc., 2016: pp. 1129–1134. doi:10.1002/9781119296126.ch191.](https://dl.dropboxusercontent.com/u/5636006/Paper2.pdf)
 - This paper compares the deformation behaviour in a two-phase Titanium alloy with varying degrees of macrozones.
 
-[D. Lunt, T. Busolo, X. Xu, J.Q. da Fonseca, M. Preuss, *Effect of nanoscale \alpha-2 precipitation on strain localisation in a two-phase Ti-allo*y, Acta Materialia. 129 (2017) 72–82](http://www.sciencedirect.com/science/article/pii/S1359645417301696)
+[D. Lunt, T. Busolo, X. Xu, J.Q. da Fonseca, M. Preuss, **Effect of nanoscale alpha-2 precipitation on strain localisation in a two-phase Ti-alloy**, Acta Materialia. 129 (2017) 72–82](http://www.sciencedirect.com/science/article/pii/S1359645417301696)
 
-[F. Di Gioacchino, J.Q. da Fonseca, An experimental study of the polycrystalline plasticity of austenitic stainless steel, International Journal of Plasticity. (2015).](http://www.sciencedirect.com/science/article/pii/S0749641915000820)
+[F. Di Gioacchino, J.Q. da Fonseca, **An experimental study of the polycrystalline plasticity of austenitic stainless steel**, International Journal of Plasticity. (2015).](http://www.sciencedirect.com/science/article/pii/S0749641915000820)
 
-[J.Q. da Fonseca, L. Ko, The kinematics of deformation and the development of substructure in the particle deformation zone, IOP Conf. Ser.: Mater. Sci. Eng. 89 (2015) 12012. doi:10.1088/1757-899X/89/1/012012.](http://onlinelibrary.wiley.com/doi/10.1002/9781119296126.ch191/summary)
+[J.Q. da Fonseca, L. Ko, **The kinematics of deformation and the development of substructure in the particle deformation zone**, IOP Conf. Ser.: Mater. Sci. Eng. 89 (2015) 12012. doi:10.1088/1757-899X/89/1/012012.](http://onlinelibrary.wiley.com/doi/10.1002/9781119296126.ch191/summary)
