@@ -1,4 +1,4 @@
-##Please put your name, status, together with a short description of what you'd like to gain from HR-DIC.
+## Please put your name, status, together with a short description of what you'd like to gain from HR-DIC.
 
 ### Rhys Thomas (3rd year PhD)
 
