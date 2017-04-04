@@ -1,7 +1,7 @@
 ## Please put your name, status, together with a short description of what you'd like to gain from HR-DIC.
 
 ### Ed Pickering (Lecturer)
-Interested in using HRDIC to characterise the ductile-to-brittle transition in BCC alloys (and examine effect of irradiation damage to boot!)
+Interested in using HRDIC to characterise the ductile-to-brittle transition in BCC alloys (and examine effect of irradiation damage to boot!).
 
 ### Rhys Thomas (3rd year PhD)
 
