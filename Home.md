@@ -19,6 +19,8 @@
 
 ## [[Publications|Publications]]
 
+## [[Presentations|Presentations]]
+
 ## [[People|People]]
 
 ## [[Wiki requests|Requests for sections on wiki]]
