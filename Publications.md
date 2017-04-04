@@ -2,7 +2,7 @@
 
 - This paper provides a detailed overview of the water vapour remodelling technique with a specific example to stainless steel.
 
-[D. Lunt, J.Q. da Fonseca, D. Rugg, M. Preuss, **Slip Band Characterisation in Ti-6Al-4V with Varying Degrees of Macrozones**, in: V. Venkatesh, A.L. Pilchak, J.E. Allison, S. Ankem, R. Boyer, J. Christodoulou, H.L. Fraser, M.A. Imam, Y. Kosaka, H.J. Rack, A. Chatterjee, A. Woodfield (Eds.), Proceedings of the 13th World Conference on Titanium, John Wiley & Sons, Inc., 2016: pp. 1129–1134. doi:10.1002/9781119296126.ch191.
+[D. Lunt, J.Q. da Fonseca, D. Rugg, M. Preuss, **Slip Band Characterisation in Ti-6Al-4V with Varying Degrees of Macrozones**, in: V. Venkatesh, A.L. Pilchak, J.E. Allison, S. Ankem, R. Boyer, J. Christodoulou, H.L. Fraser, M.A. Imam, Y. Kosaka, H.J. Rack, A. Chatterjee, A. Woodfield (Eds.), Proceedings of the 13th World Conference on Titanium, John Wiley & Sons, Inc., 2016: pp. 1129–1134. doi:10.1002/9781119296126.ch191.]
 (https://dl.dropboxusercontent.com/u/5636006/Paper2.pdf)**
 - This paper compares the deformation behaviour in a two-phase Titanium alloy with varying degrees of macrozones.
 
