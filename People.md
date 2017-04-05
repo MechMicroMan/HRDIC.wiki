@@ -17,3 +17,6 @@ Characterisation of strain behaviour in:
 ### João Quinta da Fonseca (The Boss)
 
 Interested in using HRDIC to study polycrystalline plasticity in any material (not fussy).
+
+### Thomas Armitage (1st year PhD)
+Investigating the role of slip localisation on crack initiation and propagation in Ni base superalloys.
