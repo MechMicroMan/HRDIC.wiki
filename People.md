@@ -23,3 +23,7 @@ Investigating the role of slip localisation on crack initiation and propagation 
 
 ### Lara Debenham (1st year PhD)
 Investigating the ductile-to-brittle transition in BCC alloys using HRDIC supervised by Ed and João. I will initially be working with Ti-killed interstitial free steel.
+
+### Michael Atkinson (3rd year PhD)
+
+Applying HRDIC to aero-engine alloys (currently Ni but soon also Ti) during reversed loading. Working on developing procedures for in-situ loading experiments and combining HRDIC and EBSD datasets.
