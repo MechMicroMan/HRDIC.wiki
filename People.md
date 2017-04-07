@@ -20,3 +20,6 @@ Interested in using HRDIC to study polycrystalline plasticity in any material (n
 
 ### Thomas Armitage (1st year PhD)
 Investigating the role of slip localisation on crack initiation and propagation in Ni base superalloys.
+
+### Lara Debenham (1st year PhD)
+Investigating the ductile-to-brittle transition in BCC alloys using HRDIC supervised by Ed and João. I will initially be working with Ti-killed interstitial free steel.
