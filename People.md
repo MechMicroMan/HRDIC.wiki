@@ -27,3 +27,6 @@ Investigating the ductile-to-brittle transition in BCC alloys using HRDIC superv
 ### Michael Atkinson (3rd year PhD)
 
 Applying HRDIC to aero-engine alloys (currently Ni but soon also Ti) during reversed loading. Working on developing procedures for in-situ loading experiments and combining HRDIC and EBSD datasets.
+
+### Allan Harte (PDRA)
+Interested in relating HRDIC-observed strain to the underlying microstructure. Currently looking in detail at gamma prime size effects in Ni-based superalloy polycrystalline RR1000 and Alloy 690, some work in single crystal MD2 also. Correlating observed phenomena to underlying dislocation structures with electron channelling contrast imaging in the SEM.
