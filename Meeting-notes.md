@@ -1,12 +1,12 @@
-##02/03/2017 Meeting notes:
+## 02/03/2017 Meeting notes:
 Informal discussion on current issues and upcoming events. 
 
-###General Actions:
+### General Actions:
 - Work towards combining Zenodo - digital identifier (doi) - with Jupiter notebook and GitHub when publishing 
 - Keep up-to-date with publications from the [Santa Barbara group](https://scholar.google.com/citations?user=3whYx4UAAAAJ&hl=en), who use the speckle technique of gold deposition from solution
 
 
-###Specific Actions:
+### Specific Actions:
 - João:
     - We need to create a way of saving all data and making it accessible; investigate university cloud storage for data
     - Write code to do the hexagonal-to-orthonormal conversion
@@ -22,7 +22,7 @@ Informal discussion on current issues and upcoming events.
     - Look into presenting at British society for strain measurement conference (Sheffield)
 
 
-##09/02/2017 Meeting notes:
+## 09/02/2017 Meeting notes:
 
 - Short discussion about the EBSD-DIC approach. In next meeting Michael Atkinson will go through the script and how to use it
 - Jack suggested to block 2-days slots instead of one full week. The 5kN unit could be tested in March.
@@ -32,6 +32,6 @@ Informal discussion on current issues and upcoming events.
 ##26/01/2017 Meeting notes:
 
 - [x] Rhys to create skeleton pages
-- [ ] Joao to contact Software engineering and arrange github training
+- [x] Joao to contact Software engineering and arrange github training
 
 
