@@ -1,4 +1,4 @@
-[A. Orozco-Caballero, D. Lunt, J.D. Robson, J. Quinta da Fonseca **How magnesium accommodates local deformation incompatibility: A high-resolution digital image correlation study**, Acta Materialia 133 (2017) 367–379.](http://www.sciencedirect.com/science/article/pii/S1359645417304275)
+[A. Orozco-Caballero, D. Lunt, J.D. Robson, J. Quinta da Fonseca, **How magnesium accommodates local deformation incompatibility: A high-resolution digital image correlation study**, Acta Materialia 133 (2017) 367–379.](http://www.sciencedirect.com/science/article/pii/S1359645417304275)
 - This paper presents the styrene-assisted remodelling technique in magnesium.
 
 [F. Di Gioacchino, J.Q. da Fonseca, **Plastic strain mapping with sub-micron resolution using digital image correlation**, Experimental Mechanics. 53 (2013) 743–754.](https://dl.dropboxusercontent.com/u/5636006/Paper1.pdf)
