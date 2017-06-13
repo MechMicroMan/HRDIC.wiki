@@ -10,6 +10,6 @@ Taken by: Rhys Thomas
 ##
 <img src="https://www.dropbox.com/s/8j715b3v7j8i97v/Picture1.jpg?dl=1" width="300" height="300" />
 
-Image of gold speckles (white) on a zirconium alloys substrate (black). Produced by first sputtering an uniform gold layer on the metal surface, then passing a styrene vapour over the surface at temperature to form distinct speckles.
+Image of gold speckles (white) on a zirconium alloys substrate (black). Produced by first sputtering an uniform gold layer on the metal surface, then passing a styrene vapour over the surface at elevated temperature to form distinct speckles.
 
 Taken by: Rhys Thomas
