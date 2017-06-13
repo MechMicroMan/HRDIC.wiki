@@ -1,3 +1,44 @@
+## 08/06/2017 Meeting notes:
+General discussion ranging from software issues to presenting at TMS. details below.
+
+### Discussion Topics:
+- Decision made that we have enough licences for DaVis for now; it is only rarely that we experience access issues. However, we must stress the importance of properly closing the DaVis software when we are not using it
+- To be included on the website: blogs, links to social media, stories, visitors, conferences, generally showing activity
+- TMS 2018 attendees:
+    - Michael Atkinson (in situ reverse loading)
+    - Alberto (invited)
+    - Claudius (insitu HRDIC, cold creep)
+
+### General Actions:
+- We need to understand why our resolution is so good. We can test this by analysing different algorithms within DaVis
+- Make code dataAnalysisUtilities open source. Needs the following:
+    - additions from other users
+    - name for the code
+    - structure: function names, purpose, unit tests, use right convention for function naming
+    - packaging
+
+### Specific Actions:
+- All:
+    - Add one (or more!) items to the social media part of the wiki.
+    - Start contributing to the code by committing new functions to our own branches of the master
+- Lara Debenham:
+    - Set up social media structure - instagram, twitter, facebook (?), ready for addition of items from specific action #1
+- João QD Fonseca:
+    - Investigate website linked to GitHub via Jekyll
+- Michael Atkinson:
+    - chase up re-focussing issue in mapping with AZTEC
+- David Lunt:
+    - chase up large displacement issues with DaVis
+- Rhys Thomas:
+    - put SDD onto E1 PC
+    - reinstall windows on E1 PC to solve USB issues
+- Allan Harte
+    - Create 'issues' section on the wiki for, especially, software issues to chase with developers
+    - Speak to Michael Faulkner about MAPS brightness issues
+    - Look into Pt Deposition in the FIB for small region hrdic - good for not needing to heat up samples
+
+
+
 ## 02/03/2017 Meeting notes:
 Informal discussion on current issues and upcoming events. 
 
