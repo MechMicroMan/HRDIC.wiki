@@ -13,4 +13,4 @@
 
 [J.Q. da Fonseca, L. Ko, **The kinematics of deformation and the development of substructure in the particle deformation zone**, IOP Conf. Ser.: Mater. Sci. Eng. 89 (2015) 12012. doi:10.1088/1757-899X/89/1/012012.](http://onlinelibrary.wiley.com/doi/10.1002/9781119296126.ch191/summary)
 
-[N. P. Gurao & Satyam Suwas, Generalized scaling of misorientation angle distributions at meso-scale in deformed materials](https://www.nature.com/articles/srep05641)
+[N. P. Gurao & Satyam Suwas, **Generalized scaling of misorientation angle distributions at meso-scale in deformed materials**](https://www.nature.com/articles/srep05641)
