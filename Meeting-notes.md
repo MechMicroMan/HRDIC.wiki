@@ -14,7 +14,7 @@ General discussion on technical issues and data analysis
 - Everyone:
     - think about abstract submission for [16th European Mechanics of Materials Conference](https://emmc16.sciencesconf.org/) and discuss at next meeting
 - Michael Atkinson: 
-    - talk next time about polynomial fits to frequency distributions as a better descriptor for the data
+    - talk next time about Kernel Density Estimation as an alternative to histograms
     - put paper on wiki that describes the standard form of the normalised misorientation distribution curve
 - David Lunt:
     - put paper on wiki that describes the method for strain direction determination from hrdic data
