@@ -8,7 +8,7 @@ General discussion on technical issues and data analysis
 - How should we visualise the strain distribution? if log-log plots we should have the strain value bins distributed equally; at present the number of bins is biased towards higher strains and most of our strain values are in the low strain regime. This is especially pertinent in low strain 90-100% yield and fatigue experiments.
 - [16th European Mechanics of Materials Conference](https://emmc16.sciencesconf.org/) in Nantes, France. Deadline for abstract submission is 30th September 2017. We should decide at next meeting who wishes to go and what they will present
 - Cleaning gold-coated samples: is this possible? Claudius has tried some wiping with ethanol and got some gold removal but not excessive. David Lunt to experiment further
-- Etching before remodelling: has anyone tried this? David Lunt has seen differences in gold pattern between $\alpha$ and $\beta$ phases in Ti, likely due to OPS-induced etching. This can be useful to distinguish between phases but we unsure as to the effect that any etching-induced topography may have on the development of strain localisation at the surface
+- Etching before remodelling: has anyone tried this? David Lunt has seen differences in gold pattern between $\alpha$ and $\beta$ phases in Ti, likely due to OPS-induced etching. This can be useful to distinguish between phases but we are unsure as to the effect that any etching-induced topography may have on the development of strain localisation at the surface
 
 ## Actions:
 - Everyone:
