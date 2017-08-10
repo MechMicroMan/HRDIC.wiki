@@ -1,7 +1,7 @@
 ## 10/08/2017 Meeting notes:
 General discussion on technical issues and data analysis
 
-## Issues:
+### Issues:
 - Currently a booting problem with E1 PC. Now solved by Tom: do not boot PC with external hard drive(s) attached with USB; for some reason this is confusing the boot up. We have has USB issues with this PC in the past. There were USB issues with the sister PC on c-floor, solved by a windows upgrade - possibly the same issue.
 
 ### Discussion Topics:
@@ -10,7 +10,7 @@ General discussion on technical issues and data analysis
 - Cleaning gold-coated samples: is this possible? Claudius has tried some wiping with ethanol and got some gold removal but not excessive. David Lunt to experiment further
 - Etching before remodelling: has anyone tried this? David Lunt has seen differences in gold pattern between $\alpha$ and $\beta$ phases in Ti, likely due to OPS-induced etching. This can be useful to distinguish between phases but we are unsure as to the effect that any etching-induced topography may have on the development of strain localisation at the surface
 
-## Actions:
+### Actions:
 - Everyone:
     - think about abstract submission for [16th European Mechanics of Materials Conference](https://emmc16.sciencesconf.org/) and discuss at next meeting
 - Michael Atkinson: 
