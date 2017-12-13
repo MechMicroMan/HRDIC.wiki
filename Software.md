@@ -2,7 +2,7 @@
 
 https://fiji.sc/
 
-To stitch images with Fiji, Plugins -> Stitching -> Grid/Collection Stitching
+To stitch images with Fiji, use Plugins -> Stitching -> Grid/Collection Stitching
 
 ## Fiji image alignment
 
@@ -10,4 +10,25 @@ To align images with Fiji, import images one-by-one (in the correct order). Then
 
 ## DaVis
 
-Typically, an FFT method is used, decreasing window size from 1024x1024 to the window size of interest.
+Typically, an FFT method is used, decreasing window size from 1024x1024 to the window size of interest. The error in Exx will increase as the window size is decresed, so an error analysis should be carried out to determine the optimal sub-window size.
+
+## DataAnalysisUtilities (MacOS)
+
+Our in-house data analysis package - https://github.com/MechMicroMan/DataAnalysisUtilities
+
+1. Download the package from the link above, and place in a directory
+
+2. Install Anaconda from here - https://www.anaconda.com/download/
+
+3. Put this file ( ) in the ~/.ipython/profile_default/startup/ directory, changing the path in the file to the location in which you placed DataAnalysisUtilities in Step 1
+
+4. Run the following commands in Terminal to install packages required by DataAnalysisUtilites
+
+conda install ipyparallel
+pip install peakutils
+
+5. To run the tool, use the command:
+
+jupyter notebook
+
+then browse to the DataAnalysisUtilities directory
