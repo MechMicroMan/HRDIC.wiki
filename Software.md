@@ -20,7 +20,7 @@ Our in-house data analysis package - https://github.com/MechMicroMan/DataAnalysi
 
 2. Install Anaconda from here - https://www.anaconda.com/download/
 
-3. Put this file ( ) in the ~/.ipython/profile_default/startup/ directory, changing the path in the file to the location in which you placed DataAnalysisUtilities in Step 1
+3. Put this file (https://www.dropbox.com/s/zntvsnfbrbm12k2/10-addToPath.py?dl=0) in the ~/.ipython/profile_default/startup/ directory, changing the path in the file to the location in which you placed DataAnalysisUtilities in Step 1
 
 4. Run the following commands in Terminal to install packages required by DataAnalysisUtilites
 
@@ -32,4 +32,4 @@ pip install peakutils
 
 jupyter notebook
 
-then browse to the DataAnalysisUtilities directory
+then browse to the DataAnalysisUtilities directory and select the notebook (.ipynb file)
