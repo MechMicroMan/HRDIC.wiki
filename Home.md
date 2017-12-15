@@ -1,6 +1,6 @@
 # Welcome to the HR DIC group wiki
 
-![Pretty picture by Allan](https://www.dropbox.com/s/syjpbf7892n4hqw/Allan_Ni.png?dl=1)
+![Pretty picture by Allan](https://dl.dropboxusercontent.com/s/syjpbf7892n4hqw/Allan_Ni.png?dl=1)
 
 ## [[Meeting notes|Meeting notes]]
 
