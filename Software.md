@@ -24,8 +24,6 @@ Our in-house data analysis package - https://github.com/MechMicroMan/DataAnalysi
 
 4. Run the following commands in Terminal to install packages required by DataAnalysisUtilites
 
-conda install ipyparallel
-
 pip install peakutils
 
 5. To run the tool, use the command:
