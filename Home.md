@@ -4,7 +4,9 @@
 
 ## [[Meeting notes|Meeting notes]]
 
-## [[Meeting Presentation|Meeting Presentations]]
+## Presentation
+   ### [[Meeting Presentations|Meeting Presentations]]
+   ### [[Conference Presentations|Conference Presentations]]
 
 ## Sample preparation and gold remodelling
    ### [[Gold remodelling|Gold remodelling]]
@@ -22,8 +24,6 @@
 ## Publications
    ### [[Group Publications|Group Publications]]
    ### [[Publications of interest|Publications of interest]]
-
-## [[Presentations|Presentations]]
 
 ## [[People|People]]
 
