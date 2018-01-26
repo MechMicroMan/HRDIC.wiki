@@ -5,7 +5,7 @@
 ## [[Meeting notes|Meeting notes]]
 
 ## Presentation
-   ### [[Meeting Presentations|Meeting Presentations]]
+   ### [[Presentations from group meetings|Presentations from group meetings]]
    ### [[Conference Presentations|Conference Presentations]]
 
 ## Sample preparation and gold remodelling
