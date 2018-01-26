@@ -19,7 +19,7 @@
    ### [[Software|Software]]
    ### [[Ideas for new features|Ideas]]
 
-## [[Publications|Publications]]
+## Publications
    ### [[Group Publications|Group Publications]]
    ### [[Publications of interest|Publications of interest]]
 
