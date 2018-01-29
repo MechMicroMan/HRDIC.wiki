@@ -15,6 +15,7 @@
 ## Testing
    ### [[Microscopes|Microscopes]]
    ### [[Testing|Testing]]
+   ### [[Microtesters and booking information|Microtesters and booking information]]
 
 ## Data analysis
    ### [[Technique validation|Technique validation]]
