@@ -8,5 +8,7 @@ Password: kammrathweiss
 
 Also, anyone that hasn’t used the testers please ask before using as either David Lunt or Allan Harte will show you how to use it and give the typical specimen dimensions, etc.
 
+The micro testers are currently kept in either Dave Strong's laboratory or in E1 in the MSS tower along with the control units and connectors.
+
 ## Instruction video for tensile testing using Kammrath Weiss micro testers 
 (Currently under construction)
