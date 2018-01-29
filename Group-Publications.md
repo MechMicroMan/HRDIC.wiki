@@ -8,6 +8,10 @@
 - This paper compares the deformation behaviour in a two-phase titanium alloy with varying degrees of macrozones.
 
 [D. Lunt, T. Busolo, X. Xu, J.Q. da Fonseca, M. Preuss, **Effect of nanoscale alpha-2 precipitation on strain localisation in a two-phase Ti-alloy**, Acta Materialia. 129 (2017) 72–82](http://www.sciencedirect.com/science/article/pii/S1359645417301696)
+- This paper looks at whether HRDIC is able to detect the increase in strain localisation known to occur due to alpha-2 precipitation and relates this to individual slip modes.
+
+[D. Lunt, T. Busolo, X. Xu, J.Q. da Fonseca, M. Preuss, **Quantification of strain localisation in a bimodal two-phase titanium alloy**, Scripta Materialia, Volume 145, 1 March 2018, Pages 45-49](https://www.sciencedirect.com/science/article/pii/S1359646217305985)
+- This paper compares the difference in strain localisation between the primary and secondary alpha phases in two titanium alloys subjected to different heat treatments with a particular focus on the secondary alpha regions.
 
 [F. Di Gioacchino, J.Q. da Fonseca, **An experimental study of the polycrystalline plasticity of austenitic stainless steel**, International Journal of Plasticity. (2015).](http://www.sciencedirect.com/science/article/pii/S0749641915000820)
 
