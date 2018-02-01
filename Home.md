@@ -10,6 +10,7 @@
 
 ## Sample preparation and gold remodelling
    ### [[Gold remodelling|Gold remodelling]]
+   ### [[Styrene remodelling location and setup|Styrene remodelling location and setup]]
    ### [[Materials|Materials]]
 
 ## Testing
