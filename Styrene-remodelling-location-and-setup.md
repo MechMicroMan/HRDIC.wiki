@@ -4,3 +4,6 @@ The two styrene remodelling kits are now located in different rooms (B001 and B0
 
 [B013 set up](https://www.dropbox.com/s/gfey3nm5knidnwe/Styrene%20equipment_B013.png?dl=1)
 
+[Risk Assessment](https://www.dropbox.com/s/6es6rlxptpz334k/MR0737_Remodelling_Equipment.docx?dl=1)
+
+[Styrene_COSHH](https://www.dropbox.com/s/fg5ieyp5llelwxl/styrene%20COSHH%20form.docx?dl=1)
