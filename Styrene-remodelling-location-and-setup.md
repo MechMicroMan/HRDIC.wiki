@@ -1,0 +1,1 @@
+The two styrene remodelling kits are now located in different rooms
