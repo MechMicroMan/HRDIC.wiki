@@ -6,7 +6,7 @@
 * SEM: Magellan\Quanta? Or Magellan for both to keep consistent?
 
 ### Measurements
-* Two successive images, calculate error values in Exx, Eyy (are we going to take stitching into account?)
+* Two successive images, calculate error values in Exx, Eyy
 * Take image of SEM calibration grid to asses spatial distortion
 
 ### Variables
@@ -14,3 +14,4 @@
 * Current\Dwell -> what parameters are best to minimise error and distortion
 * Focus -> Go in\out of focus to asses error
 * Brightness\Contrast -> is there an optimal histogram to achieve least noise
+* Stitching -> how does stitching affect the error values
