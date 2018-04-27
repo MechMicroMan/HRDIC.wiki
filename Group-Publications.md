@@ -1,3 +1,9 @@
+[Z. Zhang, D. Lunt, H. Abdolvand, A. Wilkinson, M. Preuss, F. Dunne **Quantitative investigation of micro slip and localization in polycrystalline materials under uniaxial tension**, Journal of Plasticity](https://doi.org/10.1016/j.ijplas.2018.04.014)
+- This paper combines HRDIC, HR-EBSD and CPFEM on studying the slip behaviour in a titanium alloy subjected to uniaxial tension.
+
+[D. Lunt, A. Orozco-Caballero, R. Thomas, P. Frankel, M. Preuss, J. Quinta da Fonseca, **Enabling high resolution strain mapping in zirconium alloys**, Materials Characterisation Volume 139, May 2018, Pages 355-363](https://doi.org/10.1016/j.matchar.2018.03.014)
+- This paper presents the styrene-assisted remodelling technique in zirconium.
+
 [A. Orozco-Caballero, D. Lunt, J.D. Robson, J. Quinta da Fonseca, **How magnesium accommodates local deformation incompatibility: A high-resolution digital image correlation study**, Acta Materialia 133 (2017) 367–379.](http://www.sciencedirect.com/science/article/pii/S1359645417304275)
 - This paper presents the styrene-assisted remodelling technique in magnesium.
 
