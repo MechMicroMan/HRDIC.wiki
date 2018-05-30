@@ -31,3 +31,7 @@ pip install peakutils
 jupyter notebook
 
 then browse to the DataAnalysisUtilities directory and select the notebook (.ipynb file)
+
+## Git
+
+Git is version control software to track changes to files/code. The university runs a course on the basics and notes from the course are available here: [http://gcapes.github.io/git-course/](http://gcapes.github.io/git-course/).
