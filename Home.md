@@ -7,6 +7,7 @@
 ## Presentation
    ### [[Presentations from group meetings|Presentations from group meetings]]
    ### [[Conference Presentations|Conference Presentations]]
+   ### [[Journal Presentations|Journal Presentations]]
 
 ## Sample preparation and gold remodelling
    ### [[Gold remodelling|Gold remodelling]]
