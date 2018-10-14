@@ -1,7 +1,7 @@
 Links to the group meeting presentations. These are for the use of the group and if you wish to use the slides of another member please ask them first.
 
 ## mid Sep 2018
-- [Allan Harte, summary of work on HRDIC-EBSd correlation and comparing the strain localisation in different Ni-base superalloys with different gamma prime sizes](https://www.dropbox.com/s/t2oetjfh9hf6eb2/20180918_summary_HrdicEbsdEcciNiGammaPrime.pptx?dl=1)
+- [Allan Harte, summary of work on HRDIC-EBSD correlation and comparing the strain localisation in different Ni-base superalloys with different gamma prime sizes](https://www.dropbox.com/s/t2oetjfh9hf6eb2/20180918_summary_HrdicEbsdEcciNiGammaPrime.pptx?dl=1)
 
 ## 25/01/2018
 - [Hanxiao Wang on Understanding the environmental effects on fatigue crack growth of stainless steels in high temperature water.](https://www.dropbox.com/s/ndeqn2iiz71h0li/Hanxiao_Wang_2018_01_25.pptx?dl=1)
