@@ -11,7 +11,7 @@ Links to raw BSE images, hrdic displacement data and ebsd data, strained in unia
 [RR1000, coarse gamma prime, ebsd](https://www.dropbox.com/sh/6xsayxadtud4oy5/AABeAcfPR42tArgFhZkrHgr8a?dl=1)<br/>
 <br/>
 ## Map parameters
-Link to map parameters for linking between DIC and EBSD data sets for fine (rrF) and coarse (rrC) data sets (crop, DIC and EBSD homologous points):<br/>
+Link to map parameters for linking between DIC and EBSD data sets for fine (rrF), coarse (rrC) and IN690 (a690) data sets (crop, DIC and EBSD homologous points):<br/>
 [Map parameters](https://www.dropbox.com/sh/srroccgkovhqmyr/AACrsGeeym3Q6j9qd56qguj_a?dl=1)<br/>
 <br/>
 
