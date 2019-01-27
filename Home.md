@@ -29,6 +29,8 @@
    ### [[Group Publications|Group Publications]]
    ### [[Publications of interest|Publications of interest]]
 
+## [[Conferences|Conferences]]
+
 ## [[People|People]]
 
 ## [[Wiki requests|Requests for sections on wiki]]
