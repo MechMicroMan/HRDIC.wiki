@@ -6,6 +6,7 @@
 Presenting: Rhys
 
 * **World-Ti**, Nantes, France, _Jun 10-14 2019_
+* **Euromat**, Stockholm, Sweden, _Sep 1-5 2019_
 * **Risø International Symposium**, Risø, Denmark, _~Sep 2019_
 * **BSSM International Conference on Advances in Experimental Mechanics**, Belfast, UK, _Sep 10-12 2019_
 * **TMS MiNES**, Baltimore, MD, USA, _Oct 6-10 2019_
