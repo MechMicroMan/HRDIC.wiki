@@ -21,6 +21,7 @@
    ### [[Microtesters and booking information|Microtesters and booking information]]
 
 ## Data analysis
+   ### [[Manuals|Manuals]]
    ### [[Technique validation|Technique validation]]
    ### [[Software|Software]]
    ### [[Ideas for new features|Ideas]]
