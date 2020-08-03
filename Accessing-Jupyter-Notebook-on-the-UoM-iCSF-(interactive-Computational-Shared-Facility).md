@@ -43,7 +43,7 @@ Note: You can also run Jupyter Notebook on the CSF (Computational Shared Facilit
 
 When you register to use iCSF, you will be provided with storage on the university servers. This is what you will see when you first open Jupyter Notebook (hence why it will be empty apart from a Scratch folder). Instructions for accessing this storage on your local PC are given [here](http://ri.itservices.manchester.ac.uk/userdocs/file-transfer/). Make sure you use `incline.itservices.manchester.ac.uk` as the hostname.
 
-To access my files, I personally use a program called 'CuberDuck' which works quite well (on Windows and Mac at least) and it very easy to set up. The settings are shown below:
+To access my files, I personally use a program called [CyberDuck](https://cyberduck.io) which works well (on Windows and Mac) and it very easy to set up. The settings are shown below (replace username and password with your own of course):
 
 ![](https://www.dropbox.com/s/syfn5n8osa4o5cm/cyberduck.png?raw=1)
 
