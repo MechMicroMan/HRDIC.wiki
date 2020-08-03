@@ -1,5 +1,7 @@
 If you are planning on analysing large datasets using DefDAP, you may consider using the [University's iCSF service](http://ri.itservices.manchester.ac.uk/icsf/). As of Aug 2020, each node has 2 x 14-core Intel Broadwell CPU with 256 GB RAM. This is significantly more powerful than an university provided laptop and has more RAM than the Linux/Windows workstations at the office. The following instructions are a simple guide on how to use Jupyter Notebook via x2go, install additional Python packages and access your files. These instructions are based on various IT Services guides, which are linked below.
 
+Note: You can also run Jupyter Notebook on the CSF (Computational Shared Facility) if you require more computational power and RAM, but this system is more complex to set up and you may need to wait. Details of how to run Jupyter Notebook on the CSF are [here](http://ri.itservices.manchester.ac.uk/csf3/software/applications/jupyter-notebook/).
+
 ## Running Jupyter Notebook on the iCSF via x2go
 
 1. First contact the IT Services RI team: its-ri-team@manchester.ac.uk to setup a iCSF\x2go user profile and provide the following details (as per [this guide by IT Services](http://ri.itservices.manchester.ac.uk/icsf/getting-started-on-icsf/user-accounts/))
@@ -33,11 +35,13 @@ If you are planning on analysing large datasets using DefDAP, you may consider u
 
 4. Run the following command to install DefDAP: `pip install defdap`
 
-5. You can then quit this terminal and go back to your browser window. You will need to restart the kernel to use the new package (Kernel > Restart)
+5. You can then quit this terminal and go back to your browser window. You will need to restart the Python kernel to use the new package (Kernel > Restart)
+
+![](https://www.dropbox.com/s/rsrn1tsxh5elr43/restart.jpg?raw=1)
 
 ## Accessing your files
 
-When you register to use iCSF\x2go, you will be provided with storage on the university servers. This is what you will see when you first open Jupyter Notebook. Instructions for accessing this storage on your local PC are given [here](http://ri.itservices.manchester.ac.uk/userdocs/file-transfer/). Make sure you use `incline.itservices.manchester.ac.uk` as the hostname.
+When you register to use iCSF, you will be provided with storage on the university servers. This is what you will see when you first open Jupyter Notebook (hence why it will be empty apart from a Scratch folder). Instructions for accessing this storage on your local PC are given [here](http://ri.itservices.manchester.ac.uk/userdocs/file-transfer/). Make sure you use `incline.itservices.manchester.ac.uk` as the hostname.
 
 To access my files, I personally use a program called 'CuberDuck' which works quite well (on Windows and Mac at least) and it very easy to set up. The settings are shown below:
 
