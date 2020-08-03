@@ -1,0 +1,46 @@
+If you are planning on analysing large datasets using DefDAP, you may consider using the [University's iCSF service](http://ri.itservices.manchester.ac.uk/icsf/). As of Aug 2020, each node has 2 x 14-core Intel Broadwell CPU with 256 GB RAM. This is significantly more powerful than an university provided laptop and has more RAM than the Linux/Windows workstations at the office. The following instructions are a simple guide on how to use Jupyter Notebook via x2go, install additional Python packages and access your files. These instructions are based on various IT Services guides, which are linked below.
+
+## Running Jupyter Notebook on the iCSF via x2go
+
+1. First contact the IT Services RI team: its-ri-team@manchester.ac.uk to setup a iCSF\x2go user profile and provide the following details (as per [this guide by IT Services](http://ri.itservices.manchester.ac.uk/icsf/getting-started-on-icsf/user-accounts/))
+- the name of the system you wish to access – in this case the iCSF and Virutal Desktop Service (x2go)
+- a brief description of why you want to use the iCSF - in this case using Jupyter Notebook on the iCSF via x2go
+- your University IT Username (not password)
+- your library card number
+- the name of your PI/supervisor/line manager
+
+#### Before continuing, make sure you are connected to the VPN
+
+2. Follow the x2go setup guides here: for [Windows](http://ri.itservices.manchester.ac.uk/virtual-desktop-service/x2go/windows/) \ [MacOS](http://ri.itservices.manchester.ac.uk/virtual-desktop-service/x2go/mac/) \ [Linux](http://ri.itservices.manchester.ac.uk/virtual-desktop-service/x2go/linux/). This will hopefully give you access to a Linux virtual machine like this:
+
+![](https://www.dropbox.com/s/26e94pp5cc2pdim/x2go.jpg?raw=1)
+
+4. Open the Terminal from the Applications menu bar in the top left (Applications > System Tools > MATE Terminal). Note: I would recommend adding a shortcut to the Terminal to the desktop (right click the shortcut in the menu bar and click 'Add this launcher to desktop).
+
+5. Run `jupyter-notebook-icsf 3/2019.07` and enter your password when prompted. You will be provided with an URL in the terminal , with a similar format to `http://localhost:7777/?token=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`. Right-click on this link in the terminal window and select 'Open Link'.
+
+## To install additional packages i.e. DefDAP:
+
+1. First, open another Terminal window and write `ssh incline256`. Type your password to login.
+
+2. Run the following two commands so that the internet is accessible:
+
+`export http_proxy=http://webproxy.its.manchester.ac.uk:3128`
+
+`export https_proxy=http://webproxy.its.manchester.ac.uk:3128`
+
+3. Run the following command to load anaconda: `module load apps/binapps/anaconda3/2019.07`
+
+4. Run the following command to install DefDAP: `pip install defdap`
+
+5. You can then quit this terminal and go back to your browser window. You will need to restart the kernel to use the new package (Kernel > Restart)
+
+## Accessing your files
+
+When you register to use iCSF\x2go, you will be provided with storage on the university servers. This is what you will see when you first open Jupyter Notebook. Instructions for accessing this storage on your local PC are given [here](http://ri.itservices.manchester.ac.uk/userdocs/file-transfer/). Make sure you use `incline.itservices.manchester.ac.uk` as the hostname.
+
+To access my files, I personally use a program called 'CuberDuck' which works quite well (on Windows and Mac at least) and it very easy to set up. The settings are shown below:
+
+![](https://www.dropbox.com/s/syfn5n8osa4o5cm/cyberduck.png?raw=1)
+
+You will then be shown a list of your files, where you can drag and drop between the university storage and your local PC.
