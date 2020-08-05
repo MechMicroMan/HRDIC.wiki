@@ -47,7 +47,7 @@ Right-click on this link in the terminal window and select 'Open Link'.
 
 ![](https://www.dropbox.com/s/rsrn1tsxh5elr43/restart.jpg?raw=1)
 
-7. Check you can import the package by typing `import defdap` into a cell. If you don't get any errors then it's worked.
+7. Check you can import the package by typing `import defdap` into a cell and running the cell. If you don't get any errors then it's worked.
 
 ## Accessing your files
 
