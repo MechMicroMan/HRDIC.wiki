@@ -21,7 +21,11 @@ Note: You can also run Jupyter Notebook on the CSF (Computational Shared Facilit
 
 4. Open the Terminal from the Applications menu bar in the top left (Applications > System Tools > MATE Terminal). Note: I would recommend adding a shortcut to the Terminal to the desktop (right click the shortcut in the menu bar and click 'Add this launcher to desktop).
 
-5. Run `jupyter-notebook-icsf 3/2019.07` and enter your password when prompted. You will be provided with an URL in the terminal , with a similar format to `http://localhost:7777/?token=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`. Right-click on this link in the terminal window and select 'Open Link'.
+5. Run `jupyter-notebook-icsf 3/2019.07` and enter your password when prompted. You will be provided with an URL in the terminal , with a similar format to:
+
+`http://localhost:7777/?token=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx` 
+
+Right-click on this link in the terminal window and select 'Open Link'.
 
 ## To install additional packages i.e. DefDAP:
 
