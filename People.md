@@ -2,7 +2,7 @@
 
 ## External
 ### David Lunt (Lead in developing synergistic irradiation mechanical-time-temperature capability at UKAEA )
-Characterising thermal and irradiation creep effects in ferritic-martensitic steels
+Characterising thermal and irradiation creep effects in ferritic-martensitic steels with general interest in plasticity and fatigue in polycrystalline materials. Knowledge of HRDIC and hands on experience of different patterning approaches depending on substrate.
 
 ### Albert Smith (Responsible for developing in-situ loading and temperature capability within a SEM, TESCAN)
 High level understanding of limitations and capabilities for setting up in-situ tests, in particular for application to HRDIC. Knowledge of small scale testing for irradiation.
@@ -15,13 +15,13 @@ Previously investigated in detail gamma prime size effects in Ni-based superallo
 Interested in using HRDIC to characterise the ductile-to-brittle transition in BCC alloys (and examine effect of irradiation damage to boot!).
 
 ### Rhys Thomas (PDRA)
-Investigating strain behaviour in irradiated and/or hydrided ZIRLO and Zircaloy-4 using styrene vapour assisted gold remodelling.
+Developer of DefDAP. PhD investigated strain behaviour in irradiated and/or hydrided ZIRLO and Zircaloy-4 using styrene vapour assisted gold remodelling.
 
 ### João Quinta da Fonseca (The Boss)
-Interested in using HRDIC to study polycrystalline plasticity in any material (not fussy).
+Interested in using HRDIC to study polycrystalline plasticity in any material (not fussy) and linking to CPFEM predictions.
 
 ### Michael Atkinson (PDRA)
-Applying HRDIC to aero-engine alloys (currently Ni but soon also Ti) during reversed loading. Working on developing procedures for in-situ loading experiments and combining HRDIC and EBSD datasets.
+Developer of DefDAP. Applied HRDIC to aero-engine alloys (currently Ni but soon also Ti) during reversed loading. Working on developing procedures for in-situ loading experiments and combining HRDIC and EBSD datasets.
 
 ## UoM PhDs
 
