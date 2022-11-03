@@ -5,7 +5,7 @@
 Characterising thermal and irradiation creep effects in ferritic-martensitic steels
 
 ### Albert Smith (Responsible for developing in-situ loading and temperature capability within a SEM, TESCAN)
-Characterising thermal and irradiation creep effects in ferritic-martensitic steels
+High level understanding of limitations and capabilities for setting up in-situ tests, in particular for application to HRDIC. Knowledge of small scale testing for irradiation.
 
 ### Allan Harte (UKAEA)
 Previously investigated in detail gamma prime size effects in Ni-based superalloy polycrystalline RR1000 and Alloy 690. Expert in ECCI.
