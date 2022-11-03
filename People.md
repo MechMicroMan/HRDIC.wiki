@@ -28,5 +28,7 @@ Applying HRDIC to aero-engine alloys (currently Ni but soon also Ti) during reve
 ### Patrick Curran 
 My project is about fatigue in titanium Ti-6Al-4V and I use HRDIC to validate my crystal plasticity model, which I can then use to predict strain localisation during monotonic and cyclic loading and how this leads to crack initiation.
 
+### Dan Scotson
+Investigating cracks and twins in ytterbium-based ceramic coatings for next generation jet engines.  
 
 ## PhDs from other institutes
