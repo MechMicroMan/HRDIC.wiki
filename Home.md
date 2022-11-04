@@ -19,6 +19,7 @@
    ### [[Microscopes|Microscopes]]
    ### [[Testing|Testing]]
    ### [[Microtesters and booking information|Microtesters and booking information]]
+   ### [[TANIST Sample Geometries]]
 
 ## Data analysis
    ### [[Manuals|Manuals]]
