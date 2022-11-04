@@ -10,6 +10,9 @@ High level understanding of limitations and capabilities for setting up in-situ 
 ### Allan Harte (UKAEA)
 Previously investigated in detail gamma prime size effects in Ni-based superalloy polycrystalline RR1000 and Alloy 690. Expert in ECCI.
 
+### Ben Poole (Lead for Micromechanics at UKAEA)
+Technique development and use of HRDIC, high-angular resolution EBSD for strain/dislocation density measurement, advanced data processing, and other micromechanical techniques for fusion materials. Mostly interested in copper and copper-base alloys (for now), irradiation effects and plasticity. Full on CPFE modeller in previous life, still dabbling with modelling now. 
+
 ## UoM Staff
 ### Ed Pickering (Lecturer)
 Interested in using HRDIC to characterise the ductile-to-brittle transition in BCC alloys (and examine effect of irradiation damage to boot!).
