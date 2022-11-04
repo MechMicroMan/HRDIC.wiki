@@ -31,4 +31,7 @@ My project is about fatigue in titanium Ti-6Al-4V and I use HRDIC to validate my
 ### Dan Scotson
 Investigating cracks and twins in ytterbium-based ceramic coatings for next generation jet engines.  
 
+### Yukun Xu
+Study the effect of aluminium on strain localisation in binary titanium alloys by EBSD combined HRDIC and investigate the twinning behaviour in pure titanium through Insitu HRDIC.
+
 ## PhDs from other institutes
