@@ -37,4 +37,8 @@ Investigating cracks and twins in ytterbium-based ceramic coatings for next gene
 ### Yukun Xu
 Study the effect of aluminium on strain localisation in binary titanium alloys by EBSD combined HRDIC and investigate the twinning behaviour in pure titanium through Insitu HRDIC.
 
+### Laura González
+
+My project seeks the understanding of strain localisation initiation during Al sheets bending. Crystal Plasticity Modelling (CPM) is used to see the effect of texture on strain localisation during bending, and HRDIC is needed to validate the strain maps obtained with CPM.
+
 ## PhDs from other institutes
