@@ -20,7 +20,7 @@ Interested in using HRDIC to characterise the ductile-to-brittle transition in B
 ### Rhys Thomas (PDRA)
 Developer of the DefDAP Python library for DIC analysis. Manage access to the workstation used for LaVision DaVis (aka C2 PC). PhD investigated strain behaviour in irradiated and/or hydrided ZIRLO and Zircaloy-4 using styrene vapour assisted gold remodelling and ex-situ mechanical testing using the FEI Magellan and Kammrath Weiss microtester. Current work is focused on XRD line profile analysis for measurement of dislocation density in irradiated Zr, but also in-situ micro mechanical testing on the TANIST.
 
-### João Quinta da Fonseca (The Boss)
+### João Quinta da Fonseca (The Old One)
 Interested in using HRDIC to study polycrystalline plasticity in any material (not fussy) and linking to CPFEM predictions.
 
 ### Michael Atkinson (PDRA)
